@@ -4,6 +4,7 @@
   "description": "Obiex Node.js API client",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
+  "files": ["dist"],
   "scripts": {
     "build": "rm -rf dist && tsc",
     "prepare": "husky install",
@@ -16,7 +17,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/obiexhq/obiex-api-javascript.git"
+    "url": "git+https://github.com/obiexhq/obiex-api-node.git"
   },
   "keywords": [
     "auth",
@@ -25,9 +26,9 @@
   "author": "Obiex HQ",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/obiexhq/obiex-api-javascript/issues"
+    "url": "https://github.com/obiexhq/obiex-api-node/issues"
   },
-  "homepage": "https://github.com/obiexhq/obiex-api-javascript#readme",
+  "homepage": "https://github.com/obiexhq/obiex-api-node#readme",
   "devDependencies": {
     "@types/form-data": "^2.2.1",
     "@types/node": "^18.11.18",
