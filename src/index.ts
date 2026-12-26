@@ -1,5 +1,5 @@
 import { removeEmptyValue, buildQueryString } from "./utils";
-import axios, { AxiosInstance, AxiosRequestConfig } from "axios";
+import axios, { AxiosInstance, InternalAxiosRequestConfig } from "axios";
 import { createHmac } from "crypto";
 import { CacheService } from "./cache";
 import { ServerError } from "./errors/server";
@@ -68,7 +68,7 @@ export class ObiexClient {
     this.cacheService = new CacheService();
   }
 
-  private requestConfig(requestConfig: AxiosRequestConfig) {
+  private requestConfig(requestConfig: InternalAxiosRequestConfig) {
     let url = requestConfig.url,
       params = requestConfig.params;
 
