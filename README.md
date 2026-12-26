@@ -10,7 +10,7 @@ An API wrapper for the [Obiex](https://obiex.finance) API. Build crypto payment 
 ## Installation
 
 ```bash
-npm install obiex-api
+npm install github:obiexhq/obiex-api-node
 ```
 
 ## Quick Start
